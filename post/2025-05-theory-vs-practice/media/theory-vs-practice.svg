@@ -1,40 +1,169 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-
-<svg:svg width="1620mm" height="1000mm" viewBox="0 0 1620 1000" version="1.1" id="svg1" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg">
-  <svg:defs id="defs4" />
-  
-  <svg:g id="theory">
-    <svg:rect id="left_sky" x="0" y="0" width="800" height="1000" style="fill:#e1f8f5" />
-    <svg:circle id="sun" cx="276" cy="341" r="95" style="fill:#fcc93a" />
-    <svg:path id="cloud1" style="fill:#ffffff" d="M 0,476 L 128,475 C 159,476 177,482 177,493 C 177,504 163,510 144,511 L 0,510 Z" />
-    <svg:path id="cloud2" style="fill:#ffffff" d="M 800,319 L 682,318 C 670,319 664,325 655,326 L 586,327 C 570,328 560,335 560,343 C 560,352 572,356 587,357 L 800,356 Z" />
-    <svg:path id="cloud3" style="fill:#ffffff" d="M 433,430 L 634,431 C 642,431 647,436 647,443 C 647,451 640,455 631,456 L 452,456 C 429,455 415,451 415,443 C 415,435 424,431 433,430 Z" />
-    <svg:path id="left_lawn" style="fill:#51c168" d="M 0,683 C 239,683 558,729 800,804 V 1000 H 0 Z" />
-    <svg:path id="triangle_shade" style="fill:#3eb163" d="M 531,737 L 566,744 L 560,785 L 540,933 L 271,785 L 559,785 Z" />
-    <svg:path id="triangle" style="fill:#292c2c;fill-rule:evenodd" d="M 271,785 L 414,536 L 559,785 Z M 310,762 L 415,582 L 518,762 Z" />
-  </svg:g>
-  <svg:g id="practice">
-    <svg:rect id="right_sky" x="800" y="0" width="820" height="1000" style="fill:#b3ebf3" />
-    <svg:path id="middle_hill" style="fill:#38a34f" d="M 1136,733 C 1156,697 1184,665 1244,651 C 1276,643 1315,644 1339,639 C 1347,637 1355,634 1363,630 L 1379,622 V 757 H 1136 Z" />
-    <svg:path id="left_hill" style="fill:#228c4e" d="M 800,610 C 837,596 885,589 925,595 C 997,604 1096,650 1237,699 V 757 H 800 Z" />
-    <svg:path id="right_hill" style="fill:#228c4e" d="M 1371,624 C 1415,602 1455,574 1483,555 C 1515,534 1539,527 1581,527 C 1598,527 1610,528 1620,531 V 697 H 1371 Z" />
-    <svg:path id="right_lawn" style="fill:#4bb666" d="M 800,732 C 917,731 1016,739 1116,727 C 1196,715 1315,673 1395,662 C 1455,653 1535,649 1620,648 V 1000 H 800 Z" />
-    <svg:path id="front_hill" style="fill:#228c4e" d="M 800,804 C 885,833 977,879 1046,943 L 956,1000 H 800 Z" />
-    <svg:path id="road" style="fill:#fdda8f" d="M 1301,683 C 1236,697 1180,717 1154,741 C 1136,758 1138,776 1158,791 C 1176,804 1204,812 1226,823 C 1250,834 1252,850 1234,864 C 1204,887 1148,903 1076,928 C 1012,949 953,973 906,1000 H 1249 C 1275,972 1312,945 1335,927 C 1363,903 1377,883 1376,867 C 1374,843 1347,823 1315,807 C 1276,792 1224,781 1204,767 C 1190,756 1194,739 1212,727 C 1240,711 1268,697 1301,683 Z" />
-    <svg:ellipse id="tree_shadow" cx="1398" cy="702" rx="67" ry="18" style="fill:#38a34f" />
-    <svg:path id="trunk" style="fill:#292c2c" d="M 1354,700 L 1357,614 C 1343,606 1331,596 1324,580 L 1333,576 C 1341,584 1348,591 1357,595 L 1360,542 L 1374,541 L 1377,599 C 1386,594 1394,587 1401,579 L 1412,582 C 1406,596 1394,610 1379,618 L 1381,700 Z" />
-    <svg:g id="foliage">
-      <svg:circle cx="1420" cy="515" r="68" style="fill:#207849" id="circle1" />
-      <svg:circle cx="1313" cy="515" r="65" style="fill:#228c4e" id="circle2" />
-      <svg:circle cx="1363" cy="461" r="65" style="fill:#228c4e" id="circle3" />
-      <svg:circle cx="1401" cy="497" r="53" style="fill:#228c4e" id="circle4" />
-    </svg:g>
-  </svg:g>
-  <svg:g id="lettering" style="fill:#292c2c">
-    <svg:path id="strokes" style="fill:none;stroke:#292c2c;stroke-width:21;stroke-linecap:butt;stroke-linejoin:miter" d="M 130,58 H 211 M 171,58 V 159 M 238,48 V 159 M 297,48 V 159 M 238,103 H 297 M 344,48 V 159 M 333,58 H 396 M 344,104 H 390 M 333,149 H 397 M 424,104 C 424,70 435,55 460,55 C 485,55 495,70 495,104 C 495,137 485,152 460,152 C 435,152 424,137 424,104 Z M 539,48 V 159 M 539,58 H 564 C 582,58 590,66 590,83 C 590,99 582,107 564,107 H 539 M 913,48 V 159 M 913,58 H 935 C 954,58 963,67 963,84 C 963,102 954,110 935,110 H 913 M 1003,48 V 159 M 1003,58 H 1024 C 1043,58 1054,66 1054,83 C 1054,99 1043,107 1024,107 H 1003 M 1239,77 C 1237,64 1229,56 1214,56 C 1194,56 1183,72 1183,104 C 1183,136 1194,152 1214,152 C 1229,152 1238,143 1240,130 M 1258,59 H 1340 M 1299,59 V 159 M 1362,48 V 159 M 1459,77 C 1457,64 1448,56 1433,56 C 1414,56 1402,72 1402,104 C 1402,136 1414,152 1433,152 C 1448,152 1457,143 1459,130 M 1498,48 V 159 M 1487,58 H 1550 M 1498,104 H 1544 M 1487,149 H 1550" />
-    <svg:path id="theory_r_leg" d="M 560,111 H 580 L 607,159 H 582 Z" />
-    <svg:path id="theory_y" d="M 609,48 H 633 L 655,97 L 674,48 H 698 L 666,117 V 159 H 645 V 118 Z" />
-    <svg:path id="practice_r_leg" d="M 1022,111 H 1044 L 1070,159 H 1046 Z" />
-    <svg:path id="practice_a" style="fill-rule:evenodd" d="M 1077,159 L 1111,48 H 1134 L 1169,159 H 1145 L 1140,138 H 1105 L 1099,159 Z M 1111,117 H 1135 L 1123,73 Z" />
-  </svg:g>
-</svg:svg>
+<svg
+   width="1620mm"
+   height="1000mm"
+   viewBox="0 0 1620 1000"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="theory-vs-practice.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="namedview4"
+     pagecolor="#7f7f7f"
+     bordercolor="#000000"
+     borderopacity="0.50196078"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="true"
+     inkscape:deskcolor="#4c4c4c"
+     inkscape:document-units="mm"
+     showborder="true"
+     inkscape:zoom="0.22155741"
+     inkscape:cx="3209.1006"
+     inkscape:cy="783.09275"
+     inkscape:window-width="3840"
+     inkscape:window-height="2054"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <g
+     id="theory">
+    <rect
+       id="left_sky"
+       x="0"
+       y="0"
+       width="800"
+       height="1000"
+       style="fill:#e1f8f5" />
+    <circle
+       id="sun"
+       cx="276"
+       cy="341"
+       r="95"
+       style="fill:#fcc93a" />
+    <path
+       id="cloud1"
+       style="fill:#ffffff"
+       d="M 0,476 L 128,475 C 159,476 177,482 177,493 C 177,504 163,510 144,511 L 0,510 Z" />
+    <path
+       id="cloud2"
+       style="fill:#ffffff"
+       d="M 800,319 L 682,318 C 670,319 664,325 655,326 L 586,327 C 570,328 560,335 560,343 C 560,352 572,356 587,357 L 800,356 Z" />
+    <path
+       id="cloud3"
+       style="fill:#ffffff"
+       d="M 433,430 L 634,431 C 642,431 647,436 647,443 C 647,451 640,455 631,456 L 452,456 C 429,455 415,451 415,443 C 415,435 424,431 433,430 Z" />
+    <path
+       id="left_lawn"
+       style="fill:#51c168"
+       d="M 0,683 C 239,683 558,729 800,804 V 1000 H 0 Z" />
+    <path
+       id="triangle_shade"
+       style="fill:#3eb163"
+       d="M 531,737 L 566,744 L 560,785 L 540,933 L 271,785 L 559,785 Z" />
+    <path
+       id="triangle"
+       style="fill:#292c2c;fill-rule:evenodd"
+       d="M 271,785 L 414,536 L 559,785 Z M 310,762 L 415,582 L 518,762 Z" />
+  </g>
+  <g
+     id="practice">
+    <rect
+       id="right_sky"
+       x="800"
+       y="0"
+       width="820"
+       height="1000"
+       style="fill:#b3ebf3" />
+    <path
+       id="middle_hill"
+       style="fill:#38a34f"
+       d="M 1136,733 C 1156,697 1184,665 1244,651 C 1276,643 1315,644 1339,639 C 1347,637 1355,634 1363,630 L 1379,622 V 757 H 1136 Z" />
+    <path
+       id="left_hill"
+       style="fill:#228c4e"
+       d="M 800,610 C 837,596 885,589 925,595 C 997,604 1096,650 1237,699 V 757 H 800 Z" />
+    <path
+       id="right_hill"
+       style="fill:#228c4e"
+       d="M 1371,624 C 1415,602 1455,574 1483,555 C 1515,534 1539,527 1581,527 C 1598,527 1610,528 1620,531 V 697 H 1371 Z" />
+    <path
+       id="right_lawn"
+       style="fill:#4bb666"
+       d="M 800,732 C 917,731 1016,739 1116,727 C 1196,715 1315,673 1395,662 C 1455,653 1535,649 1620,648 V 1000 H 800 Z" />
+    <path
+       id="front_hill"
+       style="fill:#228c4e"
+       d="M 800,804 C 885,833 977,879 1046,943 L 956,1000 H 800 Z" />
+    <path
+       id="road"
+       style="fill:#fdda8f"
+       d="M 1301,683 C 1236,697 1180,717 1154,741 C 1136,758 1138,776 1158,791 C 1176,804 1204,812 1226,823 C 1250,834 1252,850 1234,864 C 1204,887 1148,903 1076,928 C 1012,949 953,973 906,1000 H 1249 C 1275,972 1312,945 1335,927 C 1363,903 1377,883 1376,867 C 1374,843 1347,823 1315,807 C 1276,792 1224,781 1204,767 C 1190,756 1194,739 1212,727 C 1240,711 1268,697 1301,683 Z" />
+    <ellipse
+       id="tree_shadow"
+       cx="1398"
+       cy="702"
+       rx="67"
+       ry="18"
+       style="fill:#38a34f" />
+    <path
+       id="trunk"
+       style="fill:#292c2c"
+       d="M 1354,700 L 1357,614 C 1343,606 1331,596 1324,580 L 1333,576 C 1341,584 1348,591 1357,595 L 1360,542 L 1374,541 L 1377,599 C 1386,594 1394,587 1401,579 L 1412,582 C 1406,596 1394,610 1379,618 L 1381,700 Z" />
+    <g
+       id="foliage">
+      <circle
+         cx="1420"
+         cy="515"
+         r="68"
+         style="fill:#207849"
+         id="circle1" />
+      <circle
+         cx="1313"
+         cy="515"
+         r="65"
+         style="fill:#228c4e"
+         id="circle2" />
+      <circle
+         cx="1363"
+         cy="461"
+         r="65"
+         style="fill:#228c4e"
+         id="circle3" />
+      <circle
+         cx="1401"
+         cy="497"
+         r="53"
+         style="fill:#228c4e"
+         id="circle4" />
+    </g>
+  </g>
+  <g
+     id="lettering"
+     style="fill:#292c2c">
+    <path
+       id="strokes"
+       style="fill:none;stroke:#292c2c;stroke-width:21;stroke-linecap:butt;stroke-linejoin:miter"
+       d="M 130,58 H 211 M 171,58 V 159 M 238,48 V 159 M 297,48 V 159 M 238,103 H 297 M 344,48 V 159 M 333,58 H 396 M 344,104 H 390 M 333,149 H 397 M 424,104 C 424,70 435,55 460,55 C 485,55 495,70 495,104 C 495,137 485,152 460,152 C 435,152 424,137 424,104 Z M 539,48 V 159 M 539,58 H 564 C 582,58 590,66 590,83 C 590,99 582,107 564,107 H 539 M 913,48 V 159 M 913,58 H 935 C 954,58 963,67 963,84 C 963,102 954,110 935,110 H 913 M 1003,48 V 159 M 1003,58 H 1024 C 1043,58 1054,66 1054,83 C 1054,99 1043,107 1024,107 H 1003 M 1239,77 C 1237,64 1229,56 1214,56 C 1194,56 1183,72 1183,104 C 1183,136 1194,152 1214,152 C 1229,152 1238,143 1240,130 M 1258,59 H 1340 M 1299,59 V 159 M 1362,48 V 159 M 1459,77 C 1457,64 1448,56 1433,56 C 1414,56 1402,72 1402,104 C 1402,136 1414,152 1433,152 C 1448,152 1457,143 1459,130 M 1498,48 V 159 M 1487,58 H 1550 M 1498,104 H 1544 M 1487,149 H 1550" />
+    <path
+       id="theory_r_leg"
+       d="M 560,111 H 580 L 607,159 H 582 Z" />
+    <path
+       id="theory_y"
+       d="M 609,48 H 633 L 655,97 L 674,48 H 698 L 666,117 V 159 H 645 V 118 Z" />
+    <path
+       id="practice_r_leg"
+       d="M 1022,111 H 1044 L 1070,159 H 1046 Z" />
+    <path
+       id="practice_a"
+       style="fill-rule:evenodd"
+       d="M 1077,159 L 1111,48 H 1134 L 1169,159 H 1145 L 1140,138 H 1105 L 1099,159 Z M 1111,117 H 1135 L 1123,73 Z" />
+  </g>
+</svg>
